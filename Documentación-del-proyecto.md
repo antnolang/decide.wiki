@@ -80,7 +80,24 @@ Para la documentación, se ha hecho uso de la wiki del repositorio del código.
 Para el despliegue y el mantenimiento se ha hecho uso del software Heroku visto también en la asignatura y explicado con mayor certeza más abajo en este mismo documento.
 
 ## Ejemplo de cambio en el sistema
-1. Alguien crea una incidencia 
+Para este ejemplo se seguirá el procedimiento llevado a cabo durante el M4, el cuál difiere un poco respecto al procedimiento llevado a cabo durante el M3:
+
+1. Alguien crea una incidencia de acuerdo al [procedimiento definido en la gestión de incidencias](https://github.com/decide-dialga/decide/wiki/Gestión-de-incidencias#1-una-persona-desea-reportar-una-incidencia)
+2. Un desarrollador se asigna la tarea de acuerdo a [lo establecido en la gestión de incidencias](https://github.com/decide-dialga/decide/wiki/Gesti%C3%B3n-de-incidencias#2-un-desarrollador-desea-asignarse-una-nueva-tarea).
+3. En caso de ser aceptada la incidencia, el desarrollador abre una terminal en su repositorio local de decide-dialga y se va a la rama de su subsistema: en caso de ser voting `git checkout voting`.
+4. Crea una rama para trabajar sobre la incidencia. Suponiendo que es una incidencia en la que se solicita una nueva funcionalidad, ejecuta el siguiente comando `git checkout -b voting-feature/description_feature`.
+5. El desarrollador realiza los cambios oportunos y realiza los commits siguiendo [lo establecido en la gestión del código](https://github.com/decide-dialga/decide/wiki/Gestión-del-código).
+6. Una vez finalizado con todos los commits, pushea la rama creada junto con todos los commits a Github usando el siguiente comando `git push --set-upstream origin voting-feature/description_feature`.
+7. Ir al repositorio de Github en el navegador y crear el pull-request de la rama `voting-feature/description_feature` a `voting`. El desarrollador se autoasigna el pull-request, le añade la etiqueta `voting`, añade el pull-request al proyecto `Issues management` y finalmente indica que pertenece al milestone 4. En cuanto al título y descripción, se debe seguir el procedimiento tal y como se detalla en la [gestión del código fuente](https://github.com/decide-dialga/decide/wiki/Gestión-del-código)
+8. Una vez que el pull-request ha pasado correctamente los builds y los checks de codacy, debe procederse al mergeo.
+9. Una vez mergeado en `voting`, eliminar la rama `voting-feature/description_feature`.
+10. El desarrollador debe ir a su terminal, cambiar a la rama voting `git checkout voting`, traerse los cambios añadidos `git pull` y comprobar localmente que todo sigue funcionando como debe.
+11. Este mismo procedimiento debe repetirse para el pull-request de `voting` a `develop` y de `develop` a `master`
+
+Para ilustrar este procedimiento se presenta un ejemplo de issue y sus correspondientes commits y pull-requests realizados en el proyecto:
+- [Issue](https://github.com/antnolang/decide/issues/1)
+- [Commit](https://github.com/antnolang/decide/commit/21ca3d820d5d1df968c910897b30d61d022a4e89)
+- [Pull-request](https://github.com/antnolang/decide/pull/4)
 
 # 4. Entorno de desarrollo
 Los miembros del equipo han optado por usar sistemas operativos basados en GNU/Linux. La mayoría de los miembros han usado _Oracle Virtual Box 5.2.28_ donde se han instalado
