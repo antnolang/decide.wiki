@@ -427,7 +427,7 @@ Con respecto al versionado, otro elemento común a todos los equipos que conform
 * YYYY: Año en el que se realiza el build.
 
 # 9. Ejercicio de propuesta de cambio
-En este apartado se presenta un ejercicio como propuesta concreta de cambio en la que a partir de un cambio que se requiera, se explica paso por paso lo que hay que realizar para llevar a cabo dicho cambio.
+En este apartado se presenta un ejercicio como propuesta concreta de cambio en la que a partir de un cambio que se requiera, se explica paso por paso lo que hay que realizar para llevar a cabo dicho cambio. Se seguirán los procedimientos definidos para el milestone 3.
 
 Dicho esto, una propuesta de cambio suponiendo que el mismo usuario la va a realizar seguirá el siguiente proceso:
 
@@ -437,7 +437,7 @@ Dicho esto, una propuesta de cambio suponiendo que el mismo usuario la va a real
 
 3. Realiza una pull-request de su rama donde está trabajando esta funcionalidad a la del subsistema para el que se está realizando este cambio.
 
-4. Asigna como revisores a los consensuados por el equipo(en nuestro coso @ferruipli y @cramersito).
+4. Asigna como revisores a los consensuados por el equipo(en nuestro caso @ferruipli y @cramersito).
 
 5. Estos comprueban que todo esté correcto. En caso afirmativo se realiza el mergeo a la rama del subsistema(voting), en otro caso, uno de los revisores creará una issue para resolver el problema del pull-request, asignando al usuario como responsable.
 
