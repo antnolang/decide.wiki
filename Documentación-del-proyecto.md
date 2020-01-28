@@ -427,7 +427,21 @@ Con respecto al versionado, otro elemento común a todos los equipos que conform
 * YYYY: Año en el que se realiza el build.
 
 # 9. Ejercicio de propuesta de cambio
-TODO
+En este apartado se presenta un ejercicio como propuesta concreta de cambio en la que a partir de un cambio que se requiera, se explica paso por paso lo que hay que realizar para llevar a cabo dicho cambio.
+
+Dicho esto, una propuesta de cambio suponiendo que el mismo usuario la va a realizar seguirá el siguiente proceso:
+
+1. Un usuario realiza una issue especificando el cambio y una breve descripción del mismo. Se la autoasigna a él mismo, indica mediante las labels al subsistema que pertenece, la prioridad y el estado de ésta. Señalando también al proyecto y milestone que pertenece.
+
+2. Una vez realizados los cambios, pushea los cambios a su rama en la que está trabajando para solventar esa issue. 
+
+3. Realiza una pull-request de su rama donde está trabajando esta funcionalidad a la del subsistema para el que se está realizando este cambio.
+
+4. Asigna como revisores a los consensuados por el equipo(en nuestro coso @ferruipli y @cramersito).
+
+5. Estos comprueban que todo esté correcto. En caso afirmativo se realiza el mergeo a la rama del subsistema(voting), en otro caso, uno de los revisores creará una issue para resolver el problema del pull-request, asignando al usuario como responsable.
+
+6. Repetir hasta que se pueda mergear.
 
 # 10. Conclusiones y trabajo futuro
 Durante la realización de las mejoras correspondientes en el proyecto Decide durante el curso 2019-2020 se han desarrollado diversos retos a la hora de abordar la coordinación entre todos los subsistemas existentes en Decide-Dialga. Estos retos han servido como aprendizaje para futuros proyectos ya que se ha tenido que estar en constante comunicación con numerosos coordinadores que, a su vez, han tenido que trasladarles a sus equipos la información oportuna. 
