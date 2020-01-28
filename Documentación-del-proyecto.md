@@ -2,16 +2,16 @@ Esta documentación es una evolución de la [documentación del proyecto del M3]
 
 | Índice |
 |-------|
-|[Resumen ejecutivo](#1-resumen-ejecutivo)|
-|[Descripción del sistema](#2-descripción-del-sistema)|
-|[Visión global del proceso de desarrollo](#3-visión-global-del-proceso-de-desarrollo)|
-|[Entorno de desarrollo](#4-entorno-de-desarrollo)|
-|[Gestión de incidencias](#5-gestión-de-incidencias)|
-|[Gestión del código fuente](#6-gestión-del-código-fuente)|
-|[Gestión de la construcción e integración continua](#7-gestión-de-la-construcción-e-integración-continua)|
-|[Gestión de liberaciones, despliegue y entregas](#8-gestión-de-liberaciones,-despliegue-y-entregas)|
-|[Ejercicio de propuesta de cambio](#9-ejercicio-de-propuesta-de-cambio)|
-|[Conclusiones y trabajo futuro](#10-conclusiones-y-trabajo-futuro)|
+|[1. Resumen ejecutivo](#1-resumen-ejecutivo)|
+|[2. Descripción del sistema](#2-descripción-del-sistema)|
+|[3. Visión global del proceso de desarrollo](#3-visión-global-del-proceso-de-desarrollo)|
+|[4. Entorno de desarrollo](#4-entorno-de-desarrollo)|
+|[5. Gestión de incidencias](#5-gestión-de-incidencias)|
+|[6. Gestión del código fuente](#6-gestión-del-código-fuente)|
+|[7. Gestión de la construcción e integración continua](#7-gestión-de-la-construcción-e-integración-continua)|
+|[8. Gestión de liberaciones, despliegue y entregas](#8-gestión-de-liberaciones,-despliegue-y-entregas)|
+|[9. Ejercicio de propuesta de cambio](#9-ejercicio-de-propuesta-de-cambio)|
+|[10. Conclusiones y trabajo futuro](#10-conclusiones-y-trabajo-futuro)|
 
 # 1. Resumen ejecutivo
 Los cambios del proyecto se han centrado en especializar el sistema para llevar a cabo las votaciones para el Senado. Empezamos el proyecto con un sistema muy genérico para hacer votaciones de diversos tipos. Sin embargo, esta generalidad hacía que hubiera casos de uso que fueran más trabajosos de lo que podrían ser o que existieran modelos de datos que permitían estados que no eran consistentes para el caso concreto de votaciones para el Senado.
