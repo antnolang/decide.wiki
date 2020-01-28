@@ -1,6 +1,14 @@
-Para evitar duplicar información, se hace referencia a la [documentación del proyecto](https://github.com/decide-dialga/decide/wiki/%5Bvoting%5D-Documento-del-Proyecto) entregado en el milestone 3. A continuación, se describen nuevos detalles sobre la misma en lo referente al trabajo realizado para las mejoras del milestone 4.
+Esta documentación es una evolución de la [documentación del proyecto del M3](https://github.com/decide-dialga/decide/wiki/%5Bvoting%5D-Documento-del-Proyecto). Por lo tanto, gran parte de la información permanecerá intacta o con pequeñas modificaciones.
 
 # 1. Resumen ejecutivo
+Los cambios del proyecto se han centrado en especializar el sistema para llevar a cabo las votaciones para el Senado. Empezamos el proyecto con un sistema muy genérico para hacer votaciones de diversos tipos. Sin embargo, esta generalidad hacía que hubiera casos de uso que fueran más trabajosos de lo que podrían ser o que existieran modelos de datos que permitían estados que no eran consistentes para el caso concreto de votaciones para el Senado.
+
+Para este proyecto se presupone que se recibirá un listado con todos los candidatos de todos los partidos políticos para cada una de las provincias. Estos candidatos son los elegidos en base a unas elecciones primarias en cada uno de los partidos políticos. La principal funcionalidad implementada gira en torno a esto: crear las votaciones de forma automática a partir de un fichero de candidatos para el Senado.
+
+Todos estos cambios se han llevado a cabo en consonancia con otros tres equipos en los que cada uno se ha centrado en un módulo concreto del sistema Decide. En nuestro caso, nos hemos centrado en el módulo de Voting.
+
+Por otro lado, se han seguido una pautas comunes entre todos los equipos en cuanto a la [gestión de incidencias](#5.-Gestión-de-incidencias), de gestión del código (sección 4), y gestión de integración (sección 5) y despliegue continuo (sección 6).
+
 Se han implementado mejoras en el ciclo de integración continua y se ha desarrollado una nueva funcionalidad en el módulo de voting, junto con sus respectivos tests. Estas mejoras han sido realizadas de manera individual sin la integración con ningún otro equipo ni con ningún otro miembro de Decide-Dialga-Votación.
 
 ## Indicadores del proyecto (TODO)
