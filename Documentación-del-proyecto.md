@@ -7,7 +7,7 @@ Para este proyecto se presupone que se recibirá un listado con todos los candid
 
 Todos estos cambios se han llevado a cabo en consonancia con otros tres equipos en los que cada uno se ha centrado en un módulo concreto del sistema Decide. En nuestro caso, nos hemos centrado en el módulo de Voting.
 
-Por otro lado, se han seguido una pautas comunes entre todos los equipos en cuanto a la [gestión de incidencias](#5.-Gestión-de-incidencias), de gestión del código (sección 4), y gestión de integración (sección 5) y despliegue continuo (sección 6).
+Por otro lado, se han seguido una pautas comunes entre todos los equipos en cuanto a la [gestión de incidencias](#5.-gestión-de-incidencias), de gestión del código (sección 4), y gestión de integración (sección 5) y despliegue continuo (sección 6).
 
 Se han implementado mejoras en el ciclo de integración continua y se ha desarrollado una nueva funcionalidad en el módulo de voting, junto con sus respectivos tests. Estas mejoras han sido realizadas de manera individual sin la integración con ningún otro equipo ni con ningún otro miembro de Decide-Dialga-Votación.
 
