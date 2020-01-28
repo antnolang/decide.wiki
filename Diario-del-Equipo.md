@@ -1,0 +1,1 @@
+Decide-Dialga-Votación para el M4 ha sido realizado de forma individual, por lo que no procede documentar el diario del equipo. Ir [aquí](https://github.com/decide-dialga/decide/wiki/%5Bvoting%5D-Diario-del-Equipo) para ver el diario del equipo del M3.
