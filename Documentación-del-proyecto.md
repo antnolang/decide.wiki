@@ -66,7 +66,8 @@ Para la documentación, se ha hecho uso de la wiki del repositorio del código.
 
 Para el despliegue y el mantenimiento se ha hecho uso del software Heroku visto también en la asignatura y explicado con mayor certeza más abajo en este mismo documento.
 
-Ir a [este apartado](#9-ejercicio-de-propuesta-de-cambio) para ver un ejemplo de un cambio en el sistema.
+## Ejemplo de cambio en el sistema
+1. Alguien crea una incidencia 
 
 # 4. Entorno de desarrollo
 Los miembros del equipo han optado por usar sistemas operativos basados en GNU/Linux. La mayoría de los miembros han usado _Oracle Virtual Box 5.2.28_ donde se han instalado
