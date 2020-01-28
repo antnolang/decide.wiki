@@ -11,5 +11,5 @@
 ## Enlaces de interés
 * [Sistema desplegado](https://decide-dialga-votacion-m4.herokuapp.com/)
 * [Documentación del proyecto del M4](https://github.com/antnolang/decide/wiki/Documentaci%C3%B3n-del-proyecto)
-* [Documentación del proyecto del M3](https://github.com/decide-dialga/decide/wiki/%5Bvoting%5D-Documento-del-Proyecto)
 * [Repositorio del proyecto del M3](https://github.com/decide-dialga/decide)
+* [Documentación del proyecto del M3](https://github.com/decide-dialga/decide/wiki/%5Bvoting%5D-Documento-del-Proyecto)
